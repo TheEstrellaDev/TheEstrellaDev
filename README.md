@@ -1,47 +1,73 @@
 # José Estrella
 
-### Junior Software Developer | React · TypeScript · Python
+### Software Developer · Web Applications & Digital Solutions
 
-Software developer from Mexico and Software Engineering student at UVEG.
+I’m a software developer from Mexico 🇲🇽 and a Software Engineering student at UVEG. I build modern web experiences and practical software for real-world needs—from business websites and interactive interfaces to Python-powered applications.
 
-I build responsive web applications and practical software solutions for real-world problems. My experience includes developing websites for businesses, building frontend applications with React and TypeScript, creating Python APIs with FastAPI, and deploying projects with GitHub Actions.
+My work combines **React, TypeScript, and Python**, with experience taking projects from implementation to deployment. I value clear communication, reliable delivery, accessible design, and maintainable code.
 
-I'm interested in clean code, accessible interfaces, maintainable software, and technology that solves useful problems.
+[Portfolio](https://estrelladev.tech) · [Projects](https://github.com/TheEstrellaDev?tab=repositories)
 
-## Featured Projects
+---
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Portfolio](https://estrelladev.tech) | Personal portfolio showcasing selected web projects and freelance work. | Astro, TypeScript |
-| [Pingo Club](https://theestrelladev.github.io/pingo-club/) | Website for a children's salon, featuring services, a gallery, and appointment requests via WhatsApp. | React, TypeScript, Vite |
-| [HablaINEA AI](https://github.com/TheEstrellaDev/habla-inea-ai) | AI-assisted educational project focused on voice interaction and learning support. | Python, FastAPI |
-| [NOVA SCENTS](https://github.com/TheEstrellaDev/perfumez-zac) | Fragrance catalog with product data validation and filtering. | React, TypeScript, Vite |
-| [Fusión Zac](https://sonidofusionzac.lat) | Website for a sound and lighting services business in Zacatecas. | React, TypeScript, Vite |
+## Selected Work
 
-## Tech Stack
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://estrelladev.tech">Portfolio</a></h3>
+      <p>A curated showcase of web projects, client work, and digital solutions.</p>
+      <sub>Astro · TypeScript</sub>
+    </td>
+    <td width="50%">
+      <h3><a href="https://theestrelladev.github.io/pingo-club/">Pingo Club</a></h3>
+      <p>A responsive salon website with service information, gallery, and WhatsApp appointment requests.</p>
+      <sub>React · TypeScript · Vite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/TheEstrellaDev/habla-inea-ai">HablaINEA AI</a></h3>
+      <p>An educational AI project built around voice interaction and learning support.</p>
+      <sub>Python · FastAPI</sub>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/TheEstrellaDev/perfumez-zac">NOVA SCENTS</a></h3>
+      <p>A fragrance catalog with structured product data, filtering, and validation.</p>
+      <sub>React · TypeScript · Vite</sub>
+    </td>
+  </tr>
+</table>
 
-**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Astro  
-**Backend:** Python, FastAPI, SQLite  
-**Tools:** Git, GitHub, GitHub Actions, Linux
+<p align="center">
+  <a href="https://sonidofusionzac.lat"><strong>Fusión Zac</strong></a> — Website for a sound and lighting services business · React · TypeScript · Vite
+</p>
 
-## Currently Improving
+## Technical Skills
 
-- Automated testing and software quality
-- Backend architecture and database design
-- Secure application development
-- Professional development workflows
-- Technical English
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, TypeScript, React, Astro |
+| Backend & Data | Python, FastAPI, SQLite |
+| Development & Delivery | Git, GitHub, GitHub Actions, Linux |
+
+## Focus
+
+- Building responsive, accessible user interfaces
+- Developing and integrating web APIs
+- Improving testing, application security, and code quality
+- Designing maintainable software and practical user experiences
 
 ## Education
 
 **Universidad Virtual del Estado de Guanajuato (UVEG)**  
-B.S. in Software Engineering — In Progress
+B.S. in Software Engineering · In progress
 
-## Connect
+## Get in touch
 
-- Portfolio: [estrelladev.tech](https://estrelladev.tech)
-- GitHub: [@TheEstrellaDev](https://github.com/TheEstrellaDev)
+- **Portfolio:** [estrelladev.tech](https://estrelladev.tech)
+- **GitHub:** [@TheEstrellaDev](https://github.com/TheEstrellaDev)
 
 ---
 
-*Building useful software, learning continuously, and improving with every project.*
+<p align="center"><i>Turning ideas into useful, well-crafted software.</i></p>
