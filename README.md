@@ -1,62 +1,47 @@
-<h1 align="center">Hey there! 👋 I'm José Estrella</h1>
+# José Estrella
 
-<p align="center">
-  <b>Software Engineering Student at UVEG</b> • <b>Freelance Web Developer</b><br>
-  Linux & Open Source Enthusiast 🐧
-</p>
+### Junior Software Developer | React · TypeScript · Python
 
----
+Software developer from Mexico and Software Engineering student at UVEG.
 
-## 👨‍💻 About Me
+I build responsive web applications and practical software solutions for real-world problems. My experience includes developing websites for businesses, building frontend applications with React and TypeScript, creating Python APIs with FastAPI, and deploying projects with GitHub Actions.
 
-I'm a **Software Engineering student at UVEG (Universidad Virtual del Estado de Guanajuato)** from **Mexico 🇲🇽**, passionate about technology, software development, and continuous learning.
+I'm interested in clean code, accessible interfaces, maintainable software, and technology that solves useful problems.
 
-I enjoy building projects, exploring Linux, and documenting my journey as I grow as a developer.
+## Featured Projects
 
-This GitHub is where I share everything I learn—from university assignments and personal projects to experiments with new technologies.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Portfolio](https://estrelladev.tech) | Personal portfolio showcasing selected web projects and freelance work. | Astro, TypeScript |
+| [Pingo Club](https://theestrelladev.github.io/pingo-club/) | Website for a children's salon, featuring services, a gallery, and appointment requests via WhatsApp. | React, TypeScript, Vite |
+| [HablaINEA AI](https://github.com/TheEstrellaDev/habla-inea-ai) | AI-assisted educational project focused on voice interaction and learning support. | Python, FastAPI |
+| [NOVA SCENTS](https://github.com/TheEstrellaDev/perfumez-zac) | Fragrance catalog with product data validation and filtering. | React, TypeScript, Vite |
+| [Fusión Zac](https://sonidofusionzac.lat) | Website for a sound and lighting services business in Zacatecas. | React, TypeScript, Vite |
 
----
+## Tech Stack
 
-## 🌱 Currently Learning
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Astro  
+**Backend:** Python, FastAPI, SQLite  
+**Tools:** Git, GitHub, GitHub Actions, Linux
 
-- 🐍 Python
-- ☕ Java
-- 🐧 Linux
-- 🌐 Web Development
-- 📚 Software Engineering
+## Currently Improving
 
----
+- Automated testing and software quality
+- Backend architecture and database design
+- Secure application development
+- Professional development workflows
+- Technical English
 
-## 🛠 Tech Stack
+## Education
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode,linux,ubuntu" />
-</p>
+**Universidad Virtual del Estado de Guanajuato (UVEG)**  
+B.S. in Software Engineering — In Progress
 
----
+## Connect
 
-## 🎓 Education
-
-**Universidad Virtual del Estado de Guanajuato (UVEG)**
-
-- 🎓 Bachelor's Degree in Software Engineering *(In Progress)*
-
----
-
-## 🎯 Goals for 2026
-
-- Build high-quality personal projects
-- Strengthen my programming skills
-- Contribute to Open Source
-- Learn modern software development practices
-- Document my learning journey
+- Portfolio: [estrelladev.tech](https://estrelladev.tech)
+- GitHub: [@TheEstrellaDev](https://github.com/TheEstrellaDev)
 
 ---
 
-## 💡 Philosophy
-
-> *Learning in public, one commit at a time.*
-
----
-
-⭐ Thanks for visiting my profile!
+*Building useful software, learning continuously, and improving with every project.*
